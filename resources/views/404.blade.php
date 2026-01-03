@@ -185,7 +185,7 @@
         }
     </style>
 </head>
-<body class="font-body bg-gradient-to-br from-gray-900 to-secondary text-gray-100 min-h-screen bg-grid-pattern overflow-hidden">
+<body class="font-body bg-linear-to-br from-gray-900 to-secondary text-gray-100 min-h-screen bg-grid-pattern overflow-hidden">
     <!-- Background Elements -->
     <div class="fixed inset-0 overflow-hidden pointer-events-none">
         <div class="absolute top-1/4 left-1/4 w-72 h-72 bg-purple-500/10 rounded-full blur-3xl animate-pulse-slow"></div>
@@ -302,7 +302,7 @@
             <!-- Fun Element - Lost Astronaut -->
             <div class="mt-16 animate-fade-in-up" style="animation-delay: 1.1s">
                 <div class="inline-flex items-center space-x-4 bg-gray-800/30 border border-gray-700 rounded-2xl px-6 py-4">
-                    <div class="w-16 h-16 bg-gradient-to-r from-primary to-purple-600 rounded-full flex items-center justify-center animate-spin-slow">
+                    <div class="w-16 h-16 bg-linear-to-r from-primary to-purple-600 rounded-full flex items-center justify-center animate-spin-slow">
                         <i class="fas fa-user-astronaut text-2xl"></i>
                     </div>
                     <div class="text-left">

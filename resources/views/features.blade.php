@@ -1,18 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <title>Features | AeroSky X1</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<x-layout-normal>
     <style>
         body { font-family: 'Inter', sans-serif; bg-color: #0f172a; }
         .feature-gradient { background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%); }
         .glass-card { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
     </style>
-</head>
-<body class="bg-[#0f172a] text-white">
 
     <header class="pt-32 pb-16 px-6 text-center">
         <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-4">Engineered for <span class="text-cyan-400">Excellence.</span></h1>
@@ -134,6 +125,4 @@
             </div>
         </div>
     </section>
-
-</body>
-</html>
+</x-layout-normal>
