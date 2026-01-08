@@ -16,6 +16,18 @@ Route::get('/features', function(){
     return view('features');
 });
 
+Route::get('/specs', function(){
+    return view('specification');
+});
+
+Route::get('/gallery', function(){
+    return view('gallery');
+});
+
+Route::get('/pricing', function(){
+    return view('pricing');
+});
+
 Route::fallback(function(){
     return view('404');
 });

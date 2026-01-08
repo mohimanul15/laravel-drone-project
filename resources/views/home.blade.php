@@ -51,10 +51,12 @@
                 
                 <div class="animate-slide-in-right">
                     <div class="relative">
-                        <div class="gradient-border shine-overlay">
-                            <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                        <div class="opacity-95">
+                            <img 
                                  alt="NIGHTWING X1 Drone" 
-                                 class="w-full rounded-xl">
+                                 class="w-full rounded-xl"
+                                 src="{{asset('image/drone1.png')}}" 
+                                 />
                         </div>
                         
                         <!-- Floating tech specs -->
@@ -200,7 +202,7 @@
                 
                 <div class="animate-slide-in-right">
                     <div class="relative">
-                        <img src="https://images.unsplash.com/photo-1506947411486-9e2a3c8f2e2c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                        <img src="{{asset('image/drone-black.png')}}" 
                              alt="NIGHTWING X1 Drone Closeup" 
                              class="w-full rounded-2xl shadow-2xl">
                         
@@ -312,7 +314,7 @@
     <!-- CTA Section -->
     <section class="py-20 relative overflow-hidden">
         <!-- Background gradient -->
-        <div class="absolute inset-0 bg-gradient-to-br from-electric/10 via-transparent to-neon/10"></div>
+        <div class="absolute inset-0 bg-linear-to-br from-electric/10 via-transparent to-neon/10"></div>
         
         <div class="container mx-auto px-6 text-center relative z-10">
             <div class="max-w-4xl mx-auto animate-slide-up">
@@ -342,11 +344,11 @@
                             <span class="text-electric font-tech">427/500</span>
                         </div>
                         <div class="h-2 bg-gunmetal rounded-full overflow-hidden">
-                            <div class="h-full bg-gradient-to-r from-electric to-neon" style="width: 85%"></div>
+                            <div class="h-full bg-electric opacity-65" style="width: 85%"></div>
                         </div>
                     </div>
                     
-                    <button class="w-full py-5 bg-gradient-to-r from-electric to-neon text-black font-bold text-xl rounded-xl hover:opacity-90 transition-all duration-300 transform hover:scale-[1.02]">
+                    <button class="w-full py-5 bg-linear-to-r from-electric to-neon text-electric font-bold text-xl rounded-xl hover:opacity-90 transition-all duration-300 transform hover:scale-[1.02]">
                         <i class="fas fa-lock mr-3"></i> SECURE YOUR NIGHTWING X1
                     </button>
                 </div>

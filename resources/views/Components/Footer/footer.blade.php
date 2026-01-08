@@ -8,8 +8,7 @@
                             <i class="fas fa-drone text-black text-2xl"></i>
                         </div>
                         <div>
-                            <span class="text-2xl font-display font-bold tracking-wider">NIGHTWING</span>
-                            <span class="block text-xs font-tech tracking-widest text-electric">X1</span>
+                            <img src="{{asset('image/logo.png')}}" alt="NIGHTWING X1 Logo" class="h-28 w-auto">
                         </div>
                     </div>
                     <p class="text-silver max-w-md">

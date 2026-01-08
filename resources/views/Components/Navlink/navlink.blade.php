@@ -7,20 +7,17 @@
             </div>
             <div>
                 <a href="/" class="block">
-                    <span class="text-2xl font-display font-bold tracking-wider">NIGHTWING</span>
-                    <span class="block text-xs font-tech tracking-widest text-electric">X1</span>
+                    <img src="{{asset('image/logo1.png')}}" alt="NIGHTWING X1 Logo" class="h-16 w-auto">
                 </a>
             </div>
         </div>
 
         <div class="hidden lg:flex space-x-10">
-            <a href="/" class="font-medium hover:text-electric transition-colors duration-300 flex items-center">
-                <span class="glowing-dot mr-2"></span> HOME
-            </a>
-            <a href="/features" class="font-medium hover:text-electric transition-colors duration-300">FEATURES</a>
-            <a href="/specs" class="font-medium hover:text-electric transition-colors duration-300">SPECS</a>
-            <a href="/gallery" class="font-medium hover:text-electric transition-colors duration-300">GALLERY</a>
-            <a href="/pricing" class="font-medium hover:text-electric transition-colors duration-300">PRICING</a>
+            <x-singlenav href="/" class="font-medium hover:text-electric transition-colors duration-300 flex items-center"> <span class="glowing-dot mr-2"></span> HOME </x-singlenav>
+            <x-singlenav href="/features" class="font-medium hover:text-electric transition-colors duration-300">FEATURES</x-singlenav>
+            <x-singlenav href="/specs" class="font-medium hover:text-electric transition-colors duration-300">SPECS</x-singlenav>
+            <x-singlenav href="/gallery" class="font-medium hover:text-electric transition-colors duration-300">GALLERY</x-singlenav>
+            <x-singlenav href="/pricing" class="font-medium hover:text-electric transition-colors duration-300">PRICING</x-singlenav>
         </div>
 
         <div class="flex items-center space-x-4">
@@ -36,14 +33,14 @@
     <!-- Mobile menu -->
     <div id="mobile-menu" class="lg:hidden hidden glass-card border-t border-gunmetal">
         <div class="container mx-auto px-6 py-4 flex flex-col space-y-6">
-            <a href="#home" class="font-medium hover:text-electric transition-colors py-2 flex items-center">
+            <x-singlenav href="/" class="font-medium hover:text-electric transition-colors py-2 flex items-center">
                 <span class="glowing-dot mr-3"></span> HOME
-            </a>
-            <a href="#features" class="font-medium hover:text-electric transition-colors py-2">FEATURES</a>
-            <a href="#specs" class="font-medium hover:text-electric transition-colors py-2">SPECS</a>
-            <a href="#gallery" class="font-medium hover:text-electric transition-colors py-2">GALLERY</a>
-            <a href="#pricing" class="font-medium hover:text-electric transition-colors py-2">PRICING</a>
-        </div>
+            </x-singlenav>
+            <x-singlenav href="/features" class="font-medium hover:text-electric transition-colors py-2">FEATURES</x-singlenav>
+            <x-singlenav href="/specs" class="font-medium hover:text-electric transition-colors py-2">SPECS</x-singlenav>
+            <x-singlenav href="/gallery" class="font-medium hover:text-electric transition-colors py-2">GALLERY</x-singlenav>
+            <x-singlenav href="/pricing" class="font-medium hover:text-electric transition-colors py-2">PRICING</x-singlenav>
+       </div>
     </div>
 
     <!-- Scan line effect -->
