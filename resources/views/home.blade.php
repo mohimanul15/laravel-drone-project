@@ -25,8 +25,8 @@
                     </p>
                     
                     <div class="flex flex-col sm:flex-row space-y-6 sm:space-y-0 sm:space-x-8">
-                        <button class="px-10 py-5 bg-gradient-to-r from-electric to-neon text-electric font-bold text-xl rounded-xl hover:opacity-90 transition-all duration-300 transform hover:scale-105 flex items-center justify-center">
-                            <i class="fas fa-gem mr-3 text-electric"></i> PRE-ORDER - $2,999
+                        <button class="px-10 py-5 bg-gradient-to-r from-electric to-neon font-bold text-xl rounded-xl text-black hover:opacity-90 transition-all duration-300 transform hover:scale-105 flex items-center justify-center">
+                            <i class="fas fa-gem mr-3"></i> PRE-ORDER - $2,999
                         </button>
                         <button class="px-10 py-5 glass-card border border-electric/30 text-electric font-bold text-xl rounded-xl hover:bg-electric/10 transition-all duration-300 flex items-center justify-center">
                             <i class="fas fa-play-circle mr-3"></i> WATCH TRAILER
@@ -373,20 +373,7 @@
 
     <!-- JavaScript -->
     <script>
-        // Mobile menu toggle
-        document.getElementById('mobile-menu-button').addEventListener('click', function() {
-            const mobileMenu = document.getElementById('mobile-menu');
-            mobileMenu.classList.toggle('hidden');
-        });
-        
-        // Close mobile menu when clicking a link
-        document.querySelectorAll('#mobile-menu a').forEach(link => {
-            link.addEventListener('click', function() {
-                document.getElementById('mobile-menu').classList.add('hidden');
-            });
-        });
-        
-        // Smooth scroll for anchor links
+       // Smooth scroll for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -465,11 +452,11 @@
             
             for(let i = 0; i < 15; i++) {
                 const element = document.createElement('div');
-                element.className = 'absolute text-sm font-tech text-electric/20 pointer-events-none';
+                element.className = 'absolute text-sm font-tech text-electric/20 pointer-events-none w-auto';
                 element.textContent = specs[Math.floor(Math.random() * specs.length)];
                 
                 // Random position
-                const left = Math.random() * 100;
+                const left = Math.random() * 50;
                 const top = Math.random() * 100;
                 const size = Math.random() * 20 + 10;
                 const duration = Math.random() * 20 + 20;

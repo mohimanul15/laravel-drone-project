@@ -1,4 +1,4 @@
-<x-layout-normal>
+<x-Layout-normal>
 
     <div class="font-sans bg-onyx text-platinum overflow-x-hidden py-40">
         <!-- Background elements -->
@@ -1100,4 +1100,4 @@
             document.addEventListener('DOMContentLoaded', createFloatingPrices);
         </script>
         </div>
-</x-layout-normal>
+</x-Layout-normal>

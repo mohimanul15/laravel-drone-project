@@ -28,6 +28,13 @@ Route::get('/pricing', function(){
     return view('pricing');
 });
 
+Route::get('/clear-cache', function(){
+    Artisan::call('view:clear');
+    Artisan::call('cache:clear');
+    Artisan::call('config:clear');
+    return "Cache cleared!";
+});
+
 Route::fallback(function(){
     return view('404');
 });

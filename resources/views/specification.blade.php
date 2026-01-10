@@ -1,4 +1,4 @@
-<x-layout-normal>
+<x-Layout-normal>
 
 <div class="font-sans bg-onyx text-platinum overflow-x-hidden py-20">
     <!-- Background elements -->
@@ -748,4 +748,4 @@
     </script>
 </div>
 
-</x-layout-normal>
+</x-Layout-normal>

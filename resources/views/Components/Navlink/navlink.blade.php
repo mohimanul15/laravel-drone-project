@@ -13,11 +13,11 @@
         </div>
 
         <div class="hidden lg:flex space-x-10">
-            <x-singlenav href="/" class="font-medium hover:text-electric transition-colors duration-300 flex items-center"> <span class="glowing-dot mr-2"></span> HOME </x-singlenav>
-            <x-singlenav href="/features" class="font-medium hover:text-electric transition-colors duration-300">FEATURES</x-singlenav>
-            <x-singlenav href="/specs" class="font-medium hover:text-electric transition-colors duration-300">SPECS</x-singlenav>
-            <x-singlenav href="/gallery" class="font-medium hover:text-electric transition-colors duration-300">GALLERY</x-singlenav>
-            <x-singlenav href="/pricing" class="font-medium hover:text-electric transition-colors duration-300">PRICING</x-singlenav>
+            <x-single-nav href="/" class="font-medium hover:text-electric transition-colors duration-300 flex items-center"> <span class="glowing-dot mr-2"></span> HOME </x-single-nav>
+            <x-single-nav href="/features" class="font-medium hover:text-electric transition-colors duration-300">FEATURES</x-single-nav>
+            <x-single-nav href="/specs" class="font-medium hover:text-electric transition-colors duration-300">SPECS</x-single-nav>
+            <x-single-nav href="/gallery" class="font-medium hover:text-electric transition-colors duration-300">GALLERY</x-single-nav>
+            <x-single-nav href="/pricing" class="font-medium hover:text-electric transition-colors duration-300">PRICING</x-single-nav>
         </div>
 
         <div class="flex items-center space-x-4">
@@ -33,13 +33,13 @@
     <!-- Mobile menu -->
     <div id="mobile-menu" class="lg:hidden hidden glass-card border-t border-gunmetal">
         <div class="container mx-auto px-6 py-4 flex flex-col space-y-6">
-            <x-singlenav href="/" class="font-medium hover:text-electric transition-colors py-2 flex items-center">
+            <x-single-nav href="/" class="font-medium hover:text-electric transition-colors py-2 flex items-center">
                 <span class="glowing-dot mr-3"></span> HOME
-            </x-singlenav>
-            <x-singlenav href="/features" class="font-medium hover:text-electric transition-colors py-2">FEATURES</x-singlenav>
-            <x-singlenav href="/specs" class="font-medium hover:text-electric transition-colors py-2">SPECS</x-singlenav>
-            <x-singlenav href="/gallery" class="font-medium hover:text-electric transition-colors py-2">GALLERY</x-singlenav>
-            <x-singlenav href="/pricing" class="font-medium hover:text-electric transition-colors py-2">PRICING</x-singlenav>
+            </x-single-nav>
+            <x-single-nav href="/features" class="font-medium hover:text-electric transition-colors py-2">FEATURES</x-single-nav>
+            <x-single-nav href="/specs" class="font-medium hover:text-electric transition-colors py-2">SPECS</x-single-nav>
+            <x-single-nav href="/gallery" class="font-medium hover:text-electric transition-colors py-2">GALLERY</x-single-nav>
+            <x-single-nav href="/pricing" class="font-medium hover:text-electric transition-colors py-2">PRICING</x-single-nav>
        </div>
     </div>
 
